@@ -1,7 +1,7 @@
 # Title Suomalaiset Huijaussivustot
 # Description: Lista, joka pyrkii estämään huijaussivustoja.
 # Homepage: https://github.com/JustKiddings/huijari-tutka
-# Last modified: 29/11/2026 08:01 UTC
+# Last modified: 30/11/2026 08:01 UTC
 #
 02autopalvelut.com
 0938-turvallisuus-op.info
@@ -969,6 +969,7 @@ avero-nixal.fr
 avero-paris.com
 avero-peak.com
 avero-properties.com
+avero-rail.com
 avero-rail.info
 avero-rail.store
 avero-research.com
@@ -1477,6 +1478,7 @@ bridgehelsinki.xyz
 bridgestonesuomi.com
 brightfinland.shop
 britankotipalveluky.com
+britecasinosuomi.com
 brixtonssuomi.com
 brixtonsuomis.com
 bromo77leviesta.site
@@ -2490,6 +2492,7 @@ domainfinland.com
 domainfinland.net
 domainpalvelut.com
 domanihelsinki.com
+domaveroa.com
 domaverohq.com
 domhelsinkitopwork.icu
 domi-elisa.com
@@ -3091,6 +3094,7 @@ fastforwardfinland.com
 fastforwardhelsinki.com
 fatpiratesuomi.fi
 favero-domen.xyz
+favorsuomi.com
 faxofferspankki.icu
 fc-helsinki.com
 fcbayern-suomi.com
@@ -3510,6 +3514,8 @@ finlandes19.com
 finlandesalfin.com
 finlandescort.org
 finlandescrow.xyz
+finlandesenegalconnexionry.com
+finlandesim.net
 finlandetch.xyz
 finlandeth.xyz
 finlandethereum.xyz
@@ -3634,6 +3640,7 @@ finlandiaonline.ru
 finlandiapizza.com
 finlandiaplay24.com
 finlandiapools4d.com
+finlandiaprivateschool.com
 finlandiasailing.com
 finlandiasofa.com
 finlandiaspinzone.com
@@ -3677,6 +3684,7 @@ finlandisverige.org
 finlandisverige.se
 finlandix.com
 finlandiya101.net
+finlandiya101.org
 finlandiya6.shop
 finlandiyaa.online
 finlandiyaa.ru
@@ -3719,6 +3727,7 @@ finlandlighting.com
 finlandlink.xyz
 finlandliquid.xyz
 finlandlist.fi
+finlandlivetv.com
 finlandliving.world
 finlandloan.xyz
 finlandlocalnews.cloud
@@ -4278,6 +4287,7 @@ fortumap.com
 fortumaritime.com
 fortumarket.com
 fortumars.com
+fortumasti.site
 fortumate.com
 fortumatic.com
 fortumax.online
@@ -6123,6 +6133,7 @@ helsinkitour.live
 helsinkitourismtickets.com
 helsinkitrader.xyz
 helsinkitrading.xyz
+helsinkitram.com
 helsinkitransport.com
 helsinkitrav.com
 helsinkitribune.com
@@ -6425,6 +6436,7 @@ htg-finland.com
 htifinland.com
 htpienkonehuolto.fi
 https-mobiili-online.com
+httpskynvero-store.com
 httpsoumission-couriters.com
 httpsoumissioncouriters.com
 hturva.com
@@ -6568,6 +6580,7 @@ hyperhelsinki.xyz
 hypericefinland.com
 hypericesuomi.com
 hyrfinland.world
+hyrynsalmenhydrauliikkapalvelutjatekninenhuolto.com
 hyundaiclubfinland.com
 hyva-haukku-koirapalvelut.com
 hyvaksymiskansia-suomi-fi.com
@@ -7882,6 +7895,7 @@ kupipankki.fi
 kuriiripalvelu-suomi.com
 kuriiripalvelu.net
 kuriiripalvelut.fi
+kurufootwear-suomi.com
 kurufootwearsuomi.com
 kutyavalvonaton.hu
 kuulaspalvelut.com
@@ -8002,6 +8016,7 @@ larabetsuomi.com
 laroza-helsinki.com
 laserpalvelut.com
 laserpuhdistuspalvelu.fi
+lashluxesuomi.com
 lasihuolto.fi
 lasiturva.com
 laskentapalvelut.net
@@ -8285,6 +8300,7 @@ loihdeturva.com
 loimaanasuntopalvelu.com
 loimihuolto.com
 loistopalvelu.com
+lojasoumisticaintuitiva.online
 lokajaporakaivohuolto.fi
 loket-kantahbojonegoro.com
 lokifinland.com
@@ -8420,6 +8436,7 @@ luckysuomi365.com
 luckysuomihub.com
 luckytorillafinland.com
 ludushelsinki.com
+lueviestisi.com
 luino-il-vero-pizza-kebap.it
 lujaprohuolto.fi
 lukemattomat-viestit.com
@@ -10009,6 +10026,7 @@ nexafortum.net
 nexafortum.org
 nexafortum.xyz
 nextlevelturva.com
+nextlevelturva.ee
 nextlevelturva.info
 nextlevelturva.net
 nextlevelturva.org
@@ -11018,6 +11036,7 @@ onlinespankkifi.com
 onlinespankkifiwebsoft.com
 onlinespankkifiwebsoft.shop
 onlinetunnistautuminenfi.com
+onlinetunnistuksesta.info
 onlineyhteydet-suomi.site
 onlineyhteys-suomi.site
 onlyfansfinland.com
@@ -11400,6 +11419,7 @@ paperipankki.com
 paradoxfinland.sbs
 paragonixearnfinland.com
 parajumperstakkisuomi.xyz
+paras-iptv-finland.com
 paras-kasino-netti-finland.site
 paras-kasino-top-finland.site
 paras-kasinot-pro-suomi.site
@@ -11679,6 +11699,7 @@ pit-vipersuomi.shop
 pitbull-helsinki.com
 pitkinsuomea.fi
 pitopalvelufammu.com
+pitopalveluhaku.com
 pitopalvelukatilaine.fi
 pitopalvelupilke.fi
 pitopalvelutupasvilla.com
@@ -11917,6 +11938,7 @@ pqpfinland.site
 pranasuomi.com
 precisionfinland.com
 precisionfinland.net
+prefereresinsfinland.com
 premiersuomi.com
 premiersuomideals.com
 premiumfinland.com
@@ -13761,6 +13783,7 @@ soumir.com
 soumira.com
 soumiri.com
 soumirim.com.br
+soumirra.online
 soumis.blog
 soumis.org
 soumisa.com
@@ -13897,6 +13920,7 @@ soumissionlaveoplus.com
 soumissionlulu.com
 soumissionmauricie.com
 soumissionner.ch
+soumissionner.com
 soumissionnetacour.com
 soumissionnettoyage.com
 soumissionnettoyageqc.com
@@ -13956,9 +13980,11 @@ soumissionschauffage.com
 soumissionsclick.com
 soumissionsclimatisation.com
 soumissionscoffrage.com
+soumissionsconformite.ca
 soumissionsconstructeurs.ca
 soumissionsconstruction.com
 soumissionscouvreur.com
+soumissionscuisine.com
 soumissionsdemenagement.ca
 soumissionsebenisterie.ca
 soumissionselectricien.com
@@ -14275,6 +14301,7 @@ spinnauscasino-suomi.fi
 spinnauskasino-suomi.fi
 spinnauskasinosuomi.com
 spinnercasino-suomi.com
+spinokkio-casino-finland.com
 spinplatinum-suomi.com
 spinsofgloryfinland.com
 spinsuomi.com
@@ -15478,6 +15505,7 @@ suomiensin.com
 suomiensin.fi
 suomier.cn
 suomiescort.com
+suomieskort.space
 suomietisuvu.com
 suomietu.com
 suomietufi.com
@@ -16030,6 +16058,7 @@ suomisilver.com
 suomisinkut.com
 suomisk8fam.net
 suomisk9.com
+suomislalom.com
 suomislot.store
 suomislots1.com
 suomislotscore.com
@@ -18487,6 +18516,7 @@ vero-hydrogen.com
 vero-i-nika.ru
 vero-ia.com
 vero-iberico.com
+vero-icona.com
 vero-industrie.com
 vero-info.com
 vero-interactive.com
