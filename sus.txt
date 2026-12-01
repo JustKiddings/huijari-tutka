@@ -1,7 +1,7 @@
 # Title Suomalaiset Huijaussivustot
 # Description: Lista, joka pyrkii estämään huijaussivustoja.
 # Homepage: https://github.com/JustKiddings/huijari-tutka
-# Last modified: 30/11/2026 08:01 UTC
+# Last modified: 01/12/2026 08:01 UTC
 #
 02autopalvelut.com
 0938-turvallisuus-op.info
@@ -1462,6 +1462,7 @@ brandvero-dynmics.com
 bratz-suomi.com
 bratzfinland.com
 bratzsuomi.com
+braun-suomi.com
 braunfinland.com
 braviongamesuomi.com
 brcpsuomi.fi
@@ -1926,6 +1927,7 @@ clickhelsinki.com
 climatetechfinland.com
 climatisation-soumission.com
 clinicfinland.xyz
+cloudfinland.com
 cloudfinland.xyz
 cloudhelsinki.xyz
 cloudsaastopanki.site
@@ -2497,6 +2499,7 @@ domaverohq.com
 domhelsinkitopwork.icu
 domi-elisa.com
 dominantesetsoumis.com
+domination-et-soumission-steignent.com
 donepalvelut.online
 dongsoumizanglang.cyou
 dongsoumizanglang.shop
@@ -4484,6 +4487,7 @@ gamessuomi.com
 gametimehelsinki.com
 gamezhelsinki.xyz
 gamfin-palvelut.com
+gamingfinland.com
 gamingfinland.xyz
 gaminginfinland.com
 gantfinland.com
@@ -6292,6 +6296,7 @@ hinterviesta.com
 hippuedunvalvonta.com
 hipshakershelsinki.com
 hiqfinland.fi
+hirebushelsinki.com
 hirmuhenkilostopalvelu.com
 hirvasenitpalvelut.online
 historicrallyclubfinland.fi
@@ -7022,6 +7027,7 @@ jack-wolfskinsuomi.com
 jackburst-finland.com
 jackelyn-suomi.com
 jackpot-finlands.cfd
+jackpot-finlands.com
 jackpot-finlands.cyou
 jackpotcitycasino-suomi.com
 jackpotfrenzyfinland.com
@@ -8605,6 +8611,7 @@ maisonordea.com
 maisonsoumi.com
 maisonvero-mv.in
 maitojaterveys.fi
+majoitusvahvistus.info
 majuriturvallinen.com
 makanta.com.br
 makanta.monster
@@ -8663,6 +8670,7 @@ mankonculturalanddevelopmentassociationfinlandry.org
 mannilapalvelutoy.com
 manoloblahniksuomi.com
 manordeal.sbs
+manscapedsuomi.com
 mansikkaterveys.com
 mansionfinland.xyz
 mansuomianmo.com
@@ -8710,6 +8718,7 @@ martinfortumwater.com
 marzbanhelsinki.shop
 masculinesuomi.com
 maskhelsinki.xyz
+masonpearsonsuomi.com
 masoumi-customs.com
 masoumiamlak.com
 masoumian.us
@@ -9800,6 +9809,7 @@ myterveystalo.com
 mythicalfinland.com
 myvero-advisory.com
 myvero-consulting.com
+myvero-il.com
 myvero-partners.com
 myynninvahvistus.com
 myyntijohtajapalvelu.com
@@ -11211,6 +11221,7 @@ oxsygenceuticalsfinland.com
 oxygenceuticalsfinland.com
 oy-trafcom.info
 oyj-trafcom.info
+oysuomini.com
 oytrafcom.info
 oz-ayti-suomi.com
 ozempicsuomi247.com
@@ -11685,6 +11696,7 @@ pintapalvelu.com
 pionipearlsfinland.store
 piperspin-finland.com
 piritanhyvinvointipalvelut.fi
+pirkanmaanlaitehuolto.com
 pirkanmaanpurkupalvelut.com
 pirkanmaanpuupalvelu.com
 pirkanmaaturva.com
@@ -12801,6 +12813,7 @@ safetyfinland.xyz
 sahapalvelut.fi
 sahkohelsinki.fi
 sahkohuoltorovaniemi.fi
+sahkoinenpalvelukeskus.info
 sahkoiset-palvelut.com
 sahkomies-suomi.fi
 sahkomieshelsinki.net
@@ -13015,6 +13028,7 @@ scuffers-finland.com
 scuffers-suomi.com
 scuffersfinland.com
 scufferssuomi.com
+scuffersuomi.com
 sdartfinland.com
 sdpinternationalhelsinki.fi
 sdpyorahuolto.fi
@@ -13234,6 +13248,7 @@ siksilkfinland.com
 silberringe-suomi.shop
 silencetourismfinland.com
 silentfinland.xyz
+sileva-helsinki.shop
 silkiehelsinki.com
 silmu-helsinki.com
 siltalapalvelut.fi
@@ -13259,6 +13274,7 @@ sipisuominen.com
 siqfinland.site
 sirfinland.one
 sirumobilcasinoer-finland.com
+sisailmajakodinturva.shop
 sisailmapalvelu.com
 sisaltopalvelut.com
 sisasuomenkone.fi
@@ -13429,6 +13445,7 @@ smviestit2020.fi
 sn-infosys-meet-helsinki.com
 snd-pay-palvelu.com
 snoopysuomi.com
+snowcastlefinland.com
 snowmobilefinland.com
 snxfinland.com
 socialcontenthelsinki.com
@@ -13640,6 +13657,7 @@ soumik.online
 soumik.pro
 soumik.site
 soumik.space
+soumik.top
 soumik.us
 soumik.work
 soumik.works
@@ -13726,6 +13744,7 @@ soumilll.com
 soumilm.xyz
 soumilop.com
 soumils.com
+soumilsahjpall.com
 soumilsarkar.dev
 soumilsrivastava.com
 soumiltonalves.com.br
@@ -13781,6 +13800,7 @@ soumiptv.store
 soumiq.com
 soumir.com
 soumira.com
+soumira.store
 soumiri.com
 soumirim.com.br
 soumirra.online
@@ -14101,6 +14121,7 @@ soumitraghosh.in
 soumitrakanungo.com
 soumitrakonar.me
 soumitralab.com
+soumitramishra.com
 soumitrarajesh.fr
 soumitrasaha.com
 soumitrasamant.in
@@ -15863,6 +15884,7 @@ suominexxf.click
 suominfl.com
 suomingdaoshu-beidedeyuwangqingdan.net
 suomingy.com
+suominiss.com
 suominline.com
 suominope.online
 suominopea.com
@@ -16871,6 +16893,7 @@ terveysvalinta.store
 terveysvalmennus.com
 terveysverstas.com
 terveysviidakko.com
+terveysviidakko.fi
 terveysvinkit.com
 terveysvinkit.site
 terveysvirasto.com
@@ -16976,6 +16999,8 @@ tietohuolto.com
 tietohuolto.fi
 tietoja-fi-suomi.com
 tietoja-suomi-fi.com
+tietojenhallintapalvelu.info
+tietojentarkistuspalvelu.info
 tietokonehuolto.info
 tietokonehuolto.org
 tietoliikennepalvelut.com
@@ -18130,6 +18155,7 @@ varatuomari-helsinki.org
 varatuomarihelsinki.com
 varatuomarihelsinki.org
 varausuomi.online
+varausvahvistus.info
 varela-helsinki.com
 varkaudensahkopalvelut.fi
 varma-oyj.com
