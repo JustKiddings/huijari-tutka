@@ -1,7 +1,7 @@
 # Title Suomalaiset Huijaussivustot
 # Description: Lista, joka pyrkii estämään huijaussivustoja.
 # Homepage: https://github.com/JustKiddings/huijari-tutka
-# Last modified: 01/12/2026 08:01 UTC
+# Last modified: 02/12/2026 08:01 UTC
 #
 02autopalvelut.com
 0938-turvallisuus-op.info
@@ -431,6 +431,7 @@ alvero-deals.com
 alvero-eyewear.com
 alvero-global.com
 alvero-health.com
+alvero-service.ch
 alvero-store.com
 alvero-systems.com
 alvero-systems.info
@@ -6343,6 +6344,7 @@ holafinlandia.com
 holafinlandia.fi
 holdhelsinki.xyz
 holidayresortfinland.com
+hollister-suomi.com
 hollister-suomi.fi
 hollistersuomi.com
 hologramfinland.xyz
@@ -8611,6 +8613,7 @@ maisonordea.com
 maisonsoumi.com
 maisonvero-mv.in
 maitojaterveys.fi
+majoitusvahvistus.com
 majoitusvahvistus.info
 majuriturvallinen.com
 makanta.com.br
@@ -12522,6 +12525,7 @@ robocatcasinos-finland.com
 robocatsuomi.com
 roborocksuomi.com
 robotaxifinland.xyz
+robotexportfinland.com
 robotfinland.xyz
 robothelsinki.fi
 robothelsinki.xyz
@@ -13803,6 +13807,7 @@ soumira.com
 soumira.store
 soumiri.com
 soumirim.com.br
+soumirra.com
 soumirra.online
 soumis.blog
 soumis.org
@@ -14156,6 +14161,7 @@ soumiyajalal.art
 soumiyp.com
 soumiyun.com
 soumize.com
+soumizetechnologiesgroup.com
 soumizhibo-hd-qq.com
 soumizhibo-qq.com
 soumizhibo.net.cn
@@ -15651,6 +15657,7 @@ suomiheroes.com
 suomihillsflowerfarm.com
 suomihiphop.com
 suomihiphop.fi
+suomihorizons.com
 suomihotellikasino.xyz
 suomihotellit.com
 suomihotelsfinder.com
@@ -18155,6 +18162,7 @@ varatuomari-helsinki.org
 varatuomarihelsinki.com
 varatuomarihelsinki.org
 varausuomi.online
+varausvahvistus.com
 varausvahvistus.info
 varela-helsinki.com
 varkaudensahkopalvelut.fi
