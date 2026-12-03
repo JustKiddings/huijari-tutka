@@ -1,7 +1,7 @@
 # Title Suomalaiset Huijaussivustot
 # Description: Lista, joka pyrkii estämään huijaussivustoja.
 # Homepage: https://github.com/JustKiddings/huijari-tutka
-# Last modified: 02/12/2026 08:01 UTC
+# Last modified: 03/12/2026 08:00 UTC
 #
 02autopalvelut.com
 0938-turvallisuus-op.info
@@ -508,6 +508,7 @@ anthonybarsoumian.com
 antinasennuspalvelu.fi
 antinmphuolto.com
 anvero-consultant.se
+anvero-evolutiva.click
 anvero-group.com
 anviestates.com
 any-pankki.icu
@@ -2653,6 +2654,7 @@ easymobilepayroll.com
 easytaxfinland.com
 eberspaecher-finland.com
 ebg-finland.com
+ebikefinland.com
 ebikehuolto.com
 ebikesuomi.com
 ebsahkopalvelu.com
@@ -4138,6 +4140,7 @@ firespins-casino-suomi.com
 firestonesuomi.com
 firevegas-suomi.com
 firola-helsinki.com
+fisherpricesuomi.com
 fishingguideinfinland.com
 fishinginhelsinki.com
 fishingtripfinland.com
@@ -4419,6 +4422,7 @@ fudusuomi.com
 fudusuomi.fi
 fuelwoodfinland.com
 fufu4dhelsinki.xyz
+fugglersuomi.com
 fugit-vero-nulla.top
 fugu-amp-almetorfinland.ru
 fullthrottlefinland.com
@@ -4558,6 +4562,7 @@ getfinland.com
 getintofinland.com
 getlucky-casino-suomi.com
 getluckycasino-suomi.com
+getsuomi.app
 getworkfinland.com
 getworkfinland.online
 getworkfinland.store
@@ -5579,6 +5584,7 @@ helsinkibutohfestival.fi
 helsinkibyboat.com
 helsinkibyeero.com
 helsinkibyheart.com
+helsinkibysea.click
 helsinkibytram.com
 helsinkicab.com
 helsinkicafe.life
@@ -6015,6 +6021,7 @@ helsinkipublic.xyz
 helsinkipulse.click
 helsinkipulse247.click
 helsinkipumpproduction.com
+helsinkiq.com
 helsinkiquantum.com
 helsinkiquantum.solutions
 helsinkiquantum.xyz
@@ -6285,6 +6292,7 @@ hillocasinosuomi.com
 hillofinland-casino.com
 hillokasino-suomi.fi
 hiltmann-fortum.com
+hiltonfinland.com
 himfinland.net
 hinauspalvelu-moilanen.com
 hinauspalvelu.website
@@ -6898,6 +6906,7 @@ iptvfinland.info
 iptvfinland.live
 iptvfinland.online
 iptvfinland.pro
+iptvfinland.sbs
 iptvfinland.shop
 iptvfinland.site
 iptvfinland.store
@@ -6907,6 +6916,7 @@ iptvfinland4k.com
 iptvfinlande.com
 iptvisuomi.pro
 iptvpalvelu.fi
+iptvpalvelu.shop
 iptvpalvelu.xyz
 iptvpalvelut.com
 iptvs-suomi.com
@@ -7397,9 +7407,11 @@ kasinoilmansuomenlisenssia.net
 kasinoitailmanrekisteroitymista.eu
 kasinoitailmanrekisteroitymista.fi
 kasinokierratystarekisteroitymista.fi
+kasinolistasuomi.com
 kasinomobiili.net
 kasinomobiilifi.com
 kasinomobiilinfofi.com
+kasinoopassuomi.com
 kasinopankkitunnuksilla.com
 kasinopelit-ilman-rekisteroitymista.com
 kasinopelit-ilman-rekisteroitymista.org
@@ -8104,6 +8116,7 @@ leaguefinland.se
 learnsuomi.com
 lecfinland.art
 lechatsoumis.com
+lecunsuomengcheyuwai.shop
 ledger-suomi.com
 ledgerfinland.xyz
 ledigger-finland.com
@@ -8412,6 +8425,7 @@ lowellsuomi.com
 lowellsuomi.net
 lowellsuomioy.com
 loyalbondsuomi.com
+loylyhelsinki.click
 lpglobalfinland.com
 lrtfinland.xyz
 lsgrillsfinland.com
@@ -8679,6 +8693,7 @@ mansionfinland.xyz
 mansuomianmo.com
 manufacturedinfinland.com
 many-helsinki-events-756119764.today
+maohusuominbiandaibo.shop
 marcjacobsfinlandonline.com
 marela-helsinki.com
 maria-casino-suomi.com
@@ -9579,6 +9594,7 @@ moovy.shop
 moovy.site
 moovy.sk
 moovy.store
+moovy.world
 moovya.info
 moovyai.com
 moovyapp.com
@@ -10364,6 +10380,7 @@ norivero-miquartzum-siopalo.top
 norma-helsinki.com
 norrahelsinki.com
 northernfinland.com
+northernlightstoursfinland.com
 northfacefinland.com
 northfaceshelsinki.com
 northfacesuomiale.com
@@ -10679,6 +10696,7 @@ oma-kanta-suomi.com
 oma-kanta.help
 oma-kanta.icu
 oma-kanta.info
+oma-kantafi-ilmoitus.com
 oma-kantafi.com
 oma-kantapalvelut.com
 oma-kantasuomii.com
@@ -10977,6 +10995,7 @@ omendonfinland.com
 omistajanvaihdospalvelu.fi
 omoihelsinki.com
 ompelimohelsinki.com
+ompelukonehelsinki.com
 omronsuomi.com
 omw2helsinki.com
 on-cloud-finland.com
@@ -11247,6 +11266,7 @@ pafcasinofinland.com
 pafsuomiplay.com
 paijanteenelamyspalvelut.com
 painonpudotussuomi.com
+paintandwinehelsinki.com
 paintinghelsinki.com
 paivanterveysuutiset.fi
 paivitykset-kanta.com
@@ -12990,6 +13010,7 @@ savaspin-finland.com
 savero-96.shop
 savero-clean.com
 savero-il.com
+savero-store.com
 savingsbankhelsinki.com
 savon-dronepalvelut.com
 savondronepalvelut.com
@@ -13738,6 +13759,7 @@ soumilionario.com
 soumilitar.club
 soumilitar.com.br
 soumilitar.online
+soumilitar.tech
 soumiliyer.engineer
 soumiljain.com
 soumiljain.in
@@ -13759,6 +13781,7 @@ soumima.com
 soumimode.com
 soumimos.online
 soumina.com
+souminaholdings.com
 souminas.com
 souminator.com
 souminator.online
@@ -14215,6 +14238,7 @@ spankki-fi-kampanja.com
 spankki-fi-kampanjaa.com
 spankki-fi-mobiili-kampanja.com
 spankki-fi-mobiili.com
+spankki-fi-tili.com
 spankki-fi.com
 spankki-hakemus-fi.com
 spankki-kampanja-mobilliifi.com
@@ -15126,6 +15150,7 @@ suomi-0.icu
 suomi-2.icu
 suomi-2.sbs
 suomi-2024.com
+suomi-ai.com
 suomi-aktivoida.xyz
 suomi-amazing.com
 suomi-app.com
@@ -15650,6 +15675,7 @@ suomihauskapeli.site
 suomihaveing.com
 suomihelmet.fi
 suomihelp.fi
+suomihemservice.se
 suomiheraa.fi
 suomiherald.com
 suomiheritage.com
@@ -15693,6 +15719,7 @@ suomiiptv.net
 suomiiptv.online
 suomiiptv.shop
 suomiiptv.store
+suomiiptv4k.com
 suomiiptvguide.com
 suomiiptvpro.com
 suomiitop10.com
@@ -15988,6 +16015,7 @@ suomiply.com
 suomipnp.com
 suomipod.store
 suomipodcast.com
+suomipoke.click
 suomipoke.fi
 suomiporno.info
 suomiporno.li
@@ -16071,6 +16099,7 @@ suomiseikkailut.cyou
 suomiseikkailut.fun
 suomiselect.com
 suomiselect.net
+suomisenrengas.com
 suomisensations.com
 suomiseo.com
 suomiseptuplechance.com
@@ -16729,6 +16758,7 @@ terveysblogifiao.info
 terveysboosti.com
 terveysbussi.com
 terveysbuusti.com
+terveyscare.com
 terveyscheck.com
 terveysdata.fi
 terveyselama.com
@@ -18216,6 +18246,7 @@ vegasino-finland.com
 vegasino-suomi.com
 vegasinocasino-finland.com
 vegasinofinland.com
+vegasinosuomi.com
 vegganfoodfinland.rest
 veiikvapesuomi.com
 veikkaus-casinohelsinki.com
@@ -18462,6 +18493,7 @@ vero-electric.com
 vero-electronics.com
 vero-elements.com
 vero-energielabels.nl
+vero-eng.com
 vero-engineering.com
 vero-enim.site
 vero-eric.com
@@ -18610,6 +18642,7 @@ vero-luxe.net
 vero-m.com
 vero-machinery.com
 vero-magni.com
+vero-maler.ch
 vero-mall.com
 vero-management.com
 vero-manager.site
@@ -18695,6 +18728,7 @@ vero-prod.site
 vero-production.com
 vero-productions.com
 vero-projects.com
+vero-property.com
 vero-publishing.com
 vero-qiuyouh.com.cn
 vero-quibusdam.com
@@ -19212,6 +19246,7 @@ voodoodreamssuomi.com
 voopoofinland.com
 voopoovapesuomi.com
 vortexfinland.xyz
+vozol-suomi.com
 vozolfinland.com
 vozolfinland.net
 vozolgear10000suomi.com
