@@ -1,7 +1,7 @@
 # Title Suomalaiset Huijaussivustot
 # Description: Lista, joka pyrkii estämään huijaussivustoja.
 # Homepage: https://github.com/JustKiddings/huijari-tutka
-# Last modified: 05/12/2026 08:00 UTC
+# Last modified: 06/12/2026 08:00 UTC
 #
 02autopalvelut.com
 0938-turvallisuus-op.info
@@ -939,6 +939,7 @@ avero-app.online
 avero-bistro.ru
 avero-buy.shop
 avero-california.com
+avero-cloudu.com
 avero-cms.ru
 avero-core.com
 avero-core.net
@@ -1578,6 +1579,7 @@ calvero-capital.com
 calvero-finance.com
 calvero-invest.com
 calvero-owl.online
+calvero-owl.ru
 calvero-spark-platform-ai.com
 calvero-spark.com
 calvero-spark.net
@@ -2655,6 +2657,7 @@ eaoyj.cn
 earebelsuomi.com
 eargasmsuomi.com
 earthangelsfinland.org
+earthangelsoffinland.org
 earthbrotherfinland.com
 easpringfinland.com
 eastern-finland.com
@@ -3262,6 +3265,7 @@ finansivalvonta.com
 finanssivalvonta-eu.com
 finanssivalvontasuomi.com
 finavero-sas.com
+finaviaoyj.com
 findajobinfinland.com
 findfinland.academy
 findfinland.community
@@ -4055,6 +4059,7 @@ finlandtime.com
 finlandtip.xyz
 finlandtoday.com
 finlandtoday.org
+finlandtoday.xyz
 finlandtodo.com
 finlandtokenization.xyz
 finlandtokenize.xyz
@@ -6327,6 +6332,7 @@ hightechfinland.com
 hihelsinki.com
 hiihtokoulusuomi.com
 hiisi-lodges-yllas-finland.com
+hikokisuomi.com
 hillasuomi.com
 hillmiles-finland.com
 hillmilesfinland.com
@@ -6969,6 +6975,7 @@ iptvisuomi.pro
 iptvpalvelu.fi
 iptvpalvelu.shop
 iptvpalvelu.xyz
+iptvpalveluntarjoajat.com
 iptvpalvelut.com
 iptvs-suomi.com
 iptvs-suomi.store
@@ -7004,6 +7011,7 @@ iptvsuomi4k.shop
 iptvsuomi8k.com
 iptvsuomi8k.pro
 iptvsuomii.com
+iptvsuomikanavat.com
 iptvsuomilive.com
 iptvsuomipalvelu.com
 iptvsuomipro.com
@@ -7266,6 +7274,7 @@ julianusturvalisus.com
 julkinenkaupanvahvistaja.com
 jumbofinland.com
 jumbospinsuomi.com
+jundravero-platinumclover.click
 junkremovalvonore.com
 jurasuomi.com
 juristi-helsinki.com
@@ -7517,6 +7526,7 @@ katisuominen.com
 katon-korjaus-palvelut.online
 katori-finland.online
 katori-finland.store
+katseyesuomi.com
 katsuomi.co.uk
 kattilahuolto.com
 kattohuolto-huopamestarit.fi
@@ -7706,6 +7716,7 @@ kingmakercasinosuomi.com
 kingmakersuomi.com
 kingoffinland.com
 kingstonsuomi.com
+kinhelsinki.com
 kipling-suomi-fi.com
 kiplingbagssuomi.com
 kiplinglaukutsuomi.com
@@ -7850,6 +7861,7 @@ kontaktipalvelut-suomi.site
 kontaktisaastopanki.site
 kontaktisaatopanki.site
 koodifinland.com
+kookaissuomi.com
 kookaisuomi.com
 kopiopalvelu.fi
 korasuomi.fi
@@ -8329,6 +8341,7 @@ livekasinorekisteroitymista.fi
 livekasinosuomi.com
 livelisuomi.com
 livelovehelsinki.com
+livelyhelsinki.com
 livephpfinland.net
 livero-ag.ch
 livero-kuechen.ch
@@ -8374,6 +8387,7 @@ logistics-finland-kh-7434042.world
 logistiikkapalvelu.com
 logitech-suomi.com
 logitechfinland.fi
+logitechmousesuomi.com
 logitechsuomi.com
 lohjanlihashuolto.fi
 lohjanlvipalveluoy.fi
@@ -10604,6 +10618,7 @@ oldschoolfinland.com
 olegsuomi.com
 olet-palveluunlogin.com
 olet-palveluunlogin.store
+oliiviahelsinki.com
 oliver-helsinki.shop
 oliverinautohuolto.fi
 olivero-ai-vinci.art
@@ -10802,7 +10817,9 @@ oma-mailing.site
 oma-mamadim.co.il
 oma-massage.com
 oma-meccanica.com
+oma-middleeast.com
 oma-mm.com
+oma-mma.com
 oma-mori.com
 oma-mori.net
 oma-mt.ru
@@ -13302,6 +13319,7 @@ shrinkprofinland.com
 shrinkprofinland.fi
 shrivivekyogahelsinki.com
 shsuomi.com
+shsuomimei.com
 shturval-forum.ru
 shturval-media.ru
 shturval-shop.online
@@ -14060,6 +14078,7 @@ soumissionhabitat.com
 soumissionhypothecaire.ca
 soumissionhypothequeenligne.com
 soumissionia.ca
+soumissionia.com
 soumissionimprimaction2000.com
 soumissionimprimerie.com
 soumissioninspection.com
@@ -14771,6 +14790,7 @@ suomenaurinkopaneelit.fi
 suomenautojavenevalitys.com
 suomenautot.com
 suomenautotalo.fi
+suomenautotarkastus.com
 suomenautotori.fi
 suomenautotukku.com
 suomenautovuokraamo.fi
@@ -16645,6 +16665,7 @@ talouspalveluvirta.com
 talousviesti.com
 talovalvontasavinainen.fi
 talvero-co.com
+talvero-group.com
 talvero-guide.top
 tamarissuomi.com
 tammipalvelut.fi
@@ -16660,6 +16681,7 @@ tansuomifeng.com
 tansuomijing.com
 tantrasecretshelsinki.com
 tanvero-hawk.online
+tanvero-hawk.ru
 tanzschuhe-suomi.shop
 taofinland.com
 taoyj.cn
@@ -17131,6 +17153,7 @@ thewhalehelsinki.com
 thinfilmsfinland.com
 things-to-do-helsinki.com
 things-to-do-in-finland.com
+thingstodohelsinki.com
 thisisfinland.co
 thisisfinlandinamerica.com
 thrakpalvelut.com
@@ -17999,6 +18022,7 @@ ulkoistettuasiakaspalvelu.fi
 ulkoporeallashuolto.com
 ullavanpalvelut.net
 ulnavero-crystalfern.click
+ulnavero-platinumflash.click
 ulosmittaus-asiakas.net
 ulpukanhuolto.shop
 ulthuolto.com
@@ -18406,6 +18430,7 @@ vejastore-suomi.com
 vejastores-suomi.com
 vejastoressuomi.com
 vejastoresuomi.com
+vejastoresuomis.com
 vejasuomi-fi.shop
 vejasuomi-fi.top
 vejasuomi.net
@@ -19993,6 +20018,7 @@ yslfinland.com
 ysuomic252.vip
 ysuominedl.online
 yuenanweiansuomeiguodabing.baby
+yuenanweiansuomeiguodabing.hair
 yukinosuomi.moe
 yukongold-casino-suomi.com
 yumenototsuomichi.com
