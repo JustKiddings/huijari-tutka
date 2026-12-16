@@ -1,7 +1,7 @@
 # Title Suomalaiset Huijaussivustot
 # Description: Lista, joka pyrkii estämään huijaussivustoja.
 # Homepage: https://github.com/JustKiddings/huijari-tutka
-# Last modified: 15/12/2026 08:01 UTC
+# Last modified: 16/12/2026 08:01 UTC
 #
 02autopalvelut.com
 0938-turvallisuus-op.info
@@ -365,6 +365,7 @@ alfcasino-finland.fi
 alfcasino-suomi.com
 algorithmhelsinki.xyz
 alibarbarvapesuomi.com
+alienvapesuomi.com
 alimasoumi.info
 alisapankki.online
 alium-helsinki.com
@@ -575,6 +576,7 @@ apteekki-terveys.info
 apteekkisuomen.com
 apteekkisuomi.com
 apulainen-huolto.pro
+apuoyj.lol
 apupalvelu.com
 apurapalvelut.com
 apuvalinepalvelu.com
@@ -785,6 +787,7 @@ askyogifinland.com
 asoumi.com
 asoumi.online
 asoypalvelut.com
+assessedpacfinland45.sbs
 assist-suomi.online
 assistance-suomein.com
 assistanthelsinki.xyz
@@ -2146,6 +2149,7 @@ coranassoumiguo.online
 core3mobilepay.com
 corefinland.xyz
 cormavero-platinumharvest.click
+cormavero-platinumlantern.click
 cornershophelsinki.com
 cornerstonefinland.com
 cornerstonehelsinki.com
@@ -2928,6 +2932,7 @@ elkkellaspankkikampanjafii.com
 ellahelsinki.com
 ellahelsinki.fi
 elmasosiaalipalvelut.fi
+elmerisuominen.org
 elmeritukipalvelut.fi
 elmiestenlodgeensear.fun
 elnaturalistafinland.com
@@ -3571,6 +3576,7 @@ finlandcabins.com
 finlandcafe.xyz
 finlandcall.com
 finlandcall.xyz
+finlandcameo.com
 finlandcamera.xyz
 finlandcamp.xyz
 finlandcandy.com
@@ -4204,6 +4210,7 @@ finlands.icu
 finlands.pl
 finlandsale.xyz
 finlandsalon.xyz
+finlandsantaclaus.com
 finlandsatoshi.xyz
 finlandsaunaweek.com
 finlandsbestgamer.com
@@ -4859,6 +4866,7 @@ gargantoonz-finland.net
 gargantoonz-finland.org
 gargsoumil.com
 garmin-finland.com
+garnavero-crystalstartrail.click
 garviestate.com
 gasfinland.xyz
 gashelsinki.xyz
@@ -7071,6 +7079,7 @@ igni-finland.casino
 ignicasino-suomi.com
 ignicasinosuomi.fi
 ignikasino-suomi.fi
+ignitevapesuomi.com
 ihmemaasuomi.fi
 ihmemaasuomi.online
 ihnfinland.info
@@ -7638,6 +7647,7 @@ julianusturvalisus.com
 julkinenkaupanvahvistaja.com
 jumbofinland.com
 jumbospinsuomi.com
+jundavero-amberjasmine.click
 jundravero-amberbutterfly.click
 jundravero-platinumclover.click
 jundravero-silverprizewheel.click
@@ -9894,6 +9904,7 @@ mobilepaydanmark.online
 mobilepaydanmarks.info
 mobilepaydanmarks.online
 mobilepaydanmerk.online
+mobilepaydaynow.com
 mobilepaydenmarks.online
 mobilepayding.com
 mobilepaydirect.com
@@ -10302,6 +10313,7 @@ muutto-helsinki.fi
 muuttofirma-helsinki.fi
 muuttohelsinki.com
 muuttopalvelu-tampere.fi
+muuttopalveluhaku.com
 muuttopalvelujarvenpaa.fi
 muuttopalvelutampere.fi
 muuttopalvelutetris.fi
@@ -10935,6 +10947,7 @@ norivahelsinki.com
 norivero-miquartzum-siopalo.top
 norma-helsinki.com
 norrahelsinki.com
+norrvikkitchensuomi.com
 northernfinland.com
 northernlightstoursfinland.com
 northfacefinland.com
@@ -11899,6 +11912,7 @@ palveluehdot26.com
 palveluhaku.com
 palveluhaku.fi
 palveluhaukat.com
+palveluhuon.com
 palveluilmoitus-smobilii.biz
 palveluilmoitus-smobilii.com
 palveluilmoitus-smobilii.site
@@ -12723,6 +12737,7 @@ puhdistuspalvelulilly.com
 puhdistuspalveluloiste.fi
 puhelinhuolto-makinen.com
 puhelinnumeronvahvistus.com
+puhelitietoviesti.com
 puheterapiapalvelutiiris.fi
 puhu-suomea.ru
 puhusuomi.fi
@@ -12825,6 +12840,7 @@ quantumhelsinki.xyz
 quebecsoumissions.pro
 queerfinland.com
 queertrailfinland.com
+quendavero-platinumpinecone.click
 quernavero-rubyfireball.click
 quero-vero-preco-do-pneu.today
 querovero-home-clients.com
@@ -13598,6 +13614,7 @@ saramassoumi.com
 sarang188helsinki.site
 sarasenioripalvelu.fi
 sark9finland.fi
+sarnavero-goldengalaxy.click
 sashamariemassoumi.com
 sashamassoumi.com
 sasiakash.online
@@ -19785,6 +19802,7 @@ vibramsuomi.com
 vibramsuomishop.com
 vibramsuomistore.com
 vicibetfinland.com
+vics-palvelut.com
 victor-bullies-finland.com
 victoriahelsinki.com
 victoriainfinland.com
@@ -19888,6 +19906,7 @@ viestit-suomifi.site
 viestit.info
 viestit.one
 viestitch.shop
+viestitori.com
 viestitse-suomi.site
 viestitsuomi.info
 viestitupa.com
@@ -20731,7 +20750,10 @@ ysuomic252.vip
 ysuominedl.online
 yuenanweiansuomeiguodabing.baby
 yuenanweiansuomeiguodabing.hair
+yuenanweiansuomeiguodabing.living
 yuenanweiansuomeiguodabing.quest
+yuenanweiansuomeiguodabing.shop
+yuenanweiansuomeiguodabing1.shop
 yukinosuomi.moe
 yukongold-casino-suomi.com
 yumenototsuomichi.com
@@ -20745,6 +20767,7 @@ zanvero-marketingautomationlabs.store
 zapad-severo-decor.ru
 zaramekotsuomi.com
 zarkovsoumisky.com
+zarnavero-violetorbit.click
 zartiquebysoumita.com
 zavero-dz.site
 zavero-fashion.com
