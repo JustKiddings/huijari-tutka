@@ -1,7 +1,7 @@
 # Title Suomalaiset Huijaussivustot
 # Description: Lista, joka pyrkii estämään huijaussivustoja.
 # Homepage: https://github.com/JustKiddings/huijari-tutka
-# Last modified: 20/12/2026 08:01 UTC
+# Last modified: 21/12/2026 08:01 UTC
 #
 02autopalvelut.com
 0938-turvallisuus-op.info
@@ -1496,6 +1496,7 @@ bootssuomi.com
 booyj.com
 borenpalvelu.com
 bosch-huolto.fi
+boschsuomi.com
 bose-suomi.com
 bosefinland.com
 bosesuomi-fi.com
@@ -2511,6 +2512,7 @@ dfyne-finland.com
 dfyne-suomi.com
 dfynefinland-fi.com
 dfynegymsuomi.com
+dfyneshopsuomi.com
 dfynesuomi-fi.com
 dfynesuomi-finland.com
 dfynesuomi.fi
@@ -2537,6 +2539,7 @@ didriksonsfinland.com
 didriksonsuomi.com
 dieselhuolto.com
 diffusionhelsinki.xyz
+digi-viestit.com
 digifinland.com
 digiflavorsuomi.com
 digilancersoumik.in
@@ -4444,6 +4447,7 @@ finlandvideo.xyz
 finlandview.xyz
 finlandviewer.xyz
 finlandvilla.com
+finlandvillage.com
 finlandvirtual.xyz
 finlandvision.xyz
 finlandvoice.xyz
@@ -5970,6 +5974,7 @@ helsinkiart.com
 helsinkiartservice.com
 helsinkiartwalk.com
 helsinkiartweek.com
+helsinkiassassins.com
 helsinkiassistant.xyz
 helsinkiauth.xyz
 helsinkiautomation.xyz
@@ -6000,6 +6005,7 @@ helsinkiboattours.com
 helsinkibot.com
 helsinkibot.xyz
 helsinkibots.xyz
+helsinkiboutique.com
 helsinkiboutiquehotel.com
 helsinkiboutiquehotels.com
 helsinkibox.pics
@@ -6606,6 +6612,7 @@ helsinkiuutiset.com
 helsinkivaatteet.com
 helsinkivalley.com
 helsinkivalue.xyz
+helsinkivantaa.si
 helsinkivaratuomari.com
 helsinkiveikkaus.click
 helsinkiveikkaus.ink
@@ -8246,6 +8253,7 @@ klendrixomavero.org
 klikhelsinki.com
 klikhelsinki.net
 klikkikasino-suomi.fi
+klofixsuomi.fi
 klovo-helsinki.com
 klvpalvelu.fi
 kmk-turvallisuuskonsultti.com
@@ -9015,6 +9023,7 @@ luckysuomi365.com
 luckysuomihub.com
 luckytorillafinland.com
 ludushelsinki.com
+luentopalvelu.com
 lueviestisi.com
 luino-il-vero-pizza-kebap.it
 lujaprohuolto.fi
@@ -9430,6 +9439,7 @@ matsuomi.site
 matsuomine.xyz
 mattojasuomi.fi
 mavero-35.store
+mavero-apple.ru
 mavero-field.online
 mavero-field.ru
 mavero-glowe.com
@@ -9630,6 +9640,7 @@ miestenkatumuodin.com
 miestenklinikka.fi
 miestenlelut.net
 miestenlethi.com
+miestenluola.com
 miestenmuoti.fi
 miestenmuoti.net
 miestenpaidatshop.shop
@@ -10309,6 +10320,7 @@ moviestash.org
 moviestat.site
 moviestat.xyz
 moviestate.icu
+moviestate.online
 moviestates.com
 moviestation.city
 moviestation.click
@@ -12867,6 +12879,7 @@ pumastorefinland.com
 pumasuomi.com
 pumasuomiofficial.com
 punavuorenautohuolto.pro
+punkaharjufinland.com
 punkkipankki.fi
 puppiesyogahelsinki.com
 purchaseautomobilepaylater.today
@@ -12913,6 +12926,7 @@ pyro-helsinki.com
 pyynto-suomi-fi.com
 qartloungefinland.com
 qavero-sa.com
+qavero-zint.com
 qbdfinland.info
 qbsuominem.info
 qingdaoyj.com
@@ -14005,6 +14019,7 @@ shsuomi.com
 shsuomimei.com
 shturval-forum.ru
 shturval-life.online
+shturval-life.ru
 shturval-log.ru
 shturval-media.ru
 shturval-shop.online
@@ -19615,6 +19630,7 @@ vero-italiano.com
 vero-italiano.se
 vero-jewelry.com
 vero-jewelryshop.com
+vero-joinery.com
 vero-k12.app
 vero-k12.com
 vero-kaa.de
