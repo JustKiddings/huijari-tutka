@@ -1,7 +1,7 @@
 # Title Suomalaiset Huijaussivustot
 # Description: Lista, joka pyrkii estämään huijaussivustoja.
 # Homepage: https://github.com/JustKiddings/huijari-tutka
-# Last modified: 23/12/2026 08:01 UTC
+# Last modified: 24/12/2026 08:01 UTC
 #
 02autopalvelut.com
 0938-turvallisuus-op.info
@@ -87,6 +87,7 @@
 5em-reccuring0-mobilepaytrac-digitalaccept1proccessinginstant.com
 5em-reccuring0-mobilepaytrac-digitalaccept1proccessinginstant.info
 5g-mobilepay-portal.net
+5soumissionsconsolidation.com
 5soumissionsdemenagement.ca
 5soumissionsevaluation.com
 5soumissionsfaillite.com
@@ -530,6 +531,7 @@ antinmphuolto.com
 anvero-consultant.se
 anvero-evolutiva.click
 anvero-group.com
+anvero-vacancies.org
 anviestates.com
 any-pankki.icu
 anyasoumi.com
@@ -1280,6 +1282,7 @@ betlabelfinland.com
 betninjasuomi.com
 betrebelssuomi.com
 betrepublic-finland.com
+betrepublic-finland.org
 betriot-suomi.com
 betriotcasinofinland.com
 betrixcasino-finland.com
@@ -1303,6 +1306,7 @@ betwartsfinland.com
 betway-finland.com
 betway-suomi.com
 betwest-finland.com
+betwest-finland.org
 betwest-suomi.com
 betwestsuomi.com
 betyopaxv.xyz
@@ -1545,6 +1549,7 @@ brcpsuomi.fi
 brcsuomi.fi
 breezevapesuomi.com
 breezevapesuomi.net
+brenavero-luckysunmeadow.click
 brestinsoumise.fr
 brewedinfinland.fi
 brfinland.fi
@@ -1594,6 +1599,7 @@ burgonandballsuomi.com
 burroughs-fortum.com
 burton-suomi.com
 business-consults-suomi.com
+businessaccessfinland.com
 businessagilityfinland.com
 businessandfinland.com
 businessfinland.tech
@@ -1623,6 +1629,7 @@ buynothingfinland.org
 buynothingsuomi.org
 buypsychedelicsfinland.com
 buytomoffinlandstorepop.shop
+buyvero-love.shop
 buzzfinland.xyz
 buzzing24cnvfinland.xyz
 buzzjgnfinland.homes
@@ -1744,6 +1751,7 @@ casino-mobilepay.com
 casino-online-finland.com
 casino-oyj.monster
 casino-suomi.net
+casino-uden-rofus-mobilepay.net
 casino-welcome-bonus-finland.shop
 casino360finland.com
 casinobiglucky-finland.com
@@ -2027,6 +2035,7 @@ clavero-vip.website
 cleanhelpfinland.com
 cleantechfinland.fi
 clementino-helsinki.com
+cleobetra-finland.org
 cleobetra-suomi.com
 cleobetracasinofinland.com
 clevero-industries.com
@@ -2816,6 +2825,7 @@ eccooutlet-suomi.com
 eccooutletssuomi.com
 eccoshoesfinland.com
 eccoshopfinland.com
+echosoumission.com
 eco-finland.com
 ecoenergysoumission.com
 ecofinland.com
@@ -3979,6 +3989,7 @@ finlandiyahaber.com
 finlandiyakasifi.com
 finlandiyakonsoloslugu.org
 finlandiyaucun.com
+finlandiyavize.com
 finlandiyavizedanismanlik.com
 finlandjazz.com
 finlandjet.xyz
@@ -5062,6 +5073,7 @@ gnosisfinland.org
 go-finland.com
 go-soumission.com
 go-spankki-to.pro
+goalstorm-finland.org
 gocarfinland.com
 godebarrassoumission.com
 godfinland.xyz
@@ -6184,6 +6196,7 @@ helsinkifinds.com
 helsinkifinland.buzz
 helsinkifinlandguide.com
 helsinkifl.online
+helsinkiflights.com
 helsinkiflow.com
 helsinkiflowerstudo.pro
 helsinkiflyin.fi
@@ -6812,6 +6825,7 @@ hoka-one-one-suomi.com
 hoka-suomi.com
 hokafinland.com
 hokaoneone-finland.com
+hokaoneonefinland.com
 hokasuomi.com
 hokasuomi.org
 hokasuomioutlet.top
@@ -7460,6 +7474,7 @@ iptvsuomi4k.com
 iptvsuomi4k.shop
 iptvsuomi8k.com
 iptvsuomi8k.pro
+iptvsuomifi.com
 iptvsuomii.com
 iptvsuomikanavat.com
 iptvsuomilive.com
@@ -7722,6 +7737,7 @@ jsouming.com
 jsterveys.fi
 jsuominen.xyz
 jsuominewi.fit
+jtkonehuolto.com
 jtpalvelut.com
 jugipelaa-finland.com
 juhasuomela.com
@@ -8100,6 +8116,7 @@ keoksipalvelut.com
 keptpalvelut.com
 keraa-kanta-asiakaspisteita.com
 kerhoviesti.com
+kerhoviestit.com
 kerrostalopalvelut.fi
 keski-helsinki.fi
 keski-suomi-portaali.fi
@@ -8179,6 +8196,7 @@ kingfinland.xyz
 kingmaker-casino-finland.com
 kingmaker-casino-suomi.com
 kingmaker-finland.com
+kingmaker-finland.org
 kingmaker-suomi.com
 kingmakercasino-finland.com
 kingmakercasinos-finland.com
@@ -8564,6 +8582,7 @@ lakipalvelutjpconsulting.com
 lakitoimistohelsinki.com
 lakitoimistothelsinki.com
 lalasagnahelsinki.com
+lalehmasoumian.com
 lameva-helsinki.com
 lampelanpalvelukoti.com
 lampo-ja-vesipalvelut.com
@@ -8963,6 +8982,7 @@ lornajanesuomi.com
 lornavero-amberwindfall.click
 lornavero-velvetstargazer.click
 lornavero-violetfireopal.click
+lornavero-violetmoonpetal.click
 lostboyshelsinki.com
 lostmarysuomi.com
 lot-helsinki-sauna-870970932.world
@@ -9053,6 +9073,7 @@ lululemonshopsuomi.com
 lululemonssuomi.com
 lululemonsuomishop.com
 lulusuomi.net
+lumavero-cosmicwindspire.click
 lumavero-ia-7-4-it.online
 lumavero-ia-7-4.com
 lumavero-ia-7-4.online
@@ -9715,6 +9736,7 @@ mintfinland.xyz
 minthelsinki.com
 minthelsinki.xyz
 mintoo-helsinki.com
+minunhelsinki.site
 minunpankki.fi
 minunsuomi.fi
 minunterveysshoti.com
@@ -11714,6 +11736,7 @@ omelo-helsinki.com
 omenahuolto.com
 omenahuolto.fi
 omendonfinland.com
+omistaja-asiakaspalvelu.com
 omistaja-asiakastuki.com
 omistajanvaihdospalvelu.fi
 omoihelsinki.com
@@ -11910,6 +11933,7 @@ osku-lahipalvelut.fi
 oslo-helsinki-coach-tour-package-no.sbs
 oslo-helsinki-train-tour-package-offers.today
 oslo-helsinki-train-tour-packages-no.sbs
+osloriohelsinkidoggs.shop
 osoitepalvelu.fi
 ospreyfinland.com
 ospreysuomi.com
@@ -11919,6 +11943,7 @@ ostaatietokantojasuomi.com
 ostabentsodiatsepiinitsuomi.com
 ostajanturva.fi
 ostakannabistaverkostasuomessa.top
+ostravero-coppernightgarden.click
 osuus-palveluhinnasto.com
 osuus-pankki.com
 osuuslatauspalvelu.com
@@ -13725,6 +13750,7 @@ saltyopals.fun
 salvero-agency.com
 salvero-boutique.com
 salvero-london.shop
+samasuomi.com
 sameda-kanta.com
 samiramassoumi.space
 sammutinhuoltohelsinki.fi
@@ -14263,6 +14289,7 @@ slowtvfinland.online
 slpfinland.info
 slpyorapalvelu.fi
 slushhelsinki.com
+smackmobilepay.com
 smart-mobilepay.com
 smartdeals-finland.com
 smartdeals-suomi.com
@@ -14278,6 +14305,7 @@ smegsuomi.com
 smobiili-avaa.com
 smobiili-elakkeella.com
 smobiili-ellakkeella.com
+smobiili-festivaali-kampanja.com
 smobiili-fi.com
 smobiili-hae-fi.com
 smobiili-kampanja-pankki-fi.com
@@ -14405,6 +14433,7 @@ soumi-fi.top
 soumi-fi2.sbs
 soumi-filand.com
 soumi-iqiyi.com
+soumi-japan.com
 soumi-kanta.site
 soumi-kanta.store
 soumi-kugou.com
@@ -15090,6 +15119,7 @@ soundcoressuomi.com
 soundcoresuomi.com
 soundfinland.xyz
 soundpeatssuomi.com
+sourcefinland.com
 sousoumi.gr
 sousoumisc.com
 sousuomi.com
@@ -15961,6 +15991,7 @@ suomensurrealistit.net
 suomensuunta.fi
 suomensuurinlastenfestivaali.com
 suomensuurpetosuojelury.com
+suomentalous.com
 suomentalousosaamisenkeskusliitto.fi
 suomentalousuutiset.blog
 suomentanssitapahtumat.com
@@ -17119,6 +17150,7 @@ suomispinfinnish.com
 suomispinhub.com
 suomispinit.com
 suomispinlake.vip
+suomispinltd.com
 suomispinnas.com
 suomispinners.com
 suomispinrank25.games
@@ -19213,12 +19245,14 @@ valvontamestari.fi
 valvontapiste.com
 valvontapiste.fi
 valvontapiste.online
+valvontapoyta.fi
 valvontavesava.fi
 valvontaviranomaisen.xyz
 valvonte.com
 valvontres.online
 valvonx.com
 valvonzandesk.com
+vammaturva.shop
 vandoeuvre-insoumis.fr
 vandoeuvre-insoumise.fr
 vandoeuvre-insoumise2027.fr
@@ -19825,6 +19859,7 @@ vero-ride.com
 vero-rides.com
 vero-ro.com
 vero-roma.com
+vero-room.online
 vero-sa.com
 vero-salon.com
 vero-samsoe.com
@@ -19962,6 +19997,7 @@ vero-well.com
 vero-wellness.com
 vero-westafrika.com
 vero-wholesale.com
+vero-wildlife.com
 vero-wm.com
 vero-x.com
 vero-x.shop
@@ -20198,6 +20234,8 @@ vipsmobilepay.work
 viralo-helsinki.com
 virelasuomi.com
 virikepalveluseija.pro
+virkavelipalvelut.fi
+virkistyspalvelut.com
 virtanen-helsinki.com
 virtanenssoumi.com
 virtanenssuomi.com
@@ -21031,6 +21069,7 @@ zenora-helsinki.com
 zentavero-silverwindfall.click
 zenthiasuomi.shop
 zenturvalgroup.com
+zenvero-learning.com
 zenwarriorhelsinki.com
 zerofinland.xyz
 zerohelsinki.xyz
