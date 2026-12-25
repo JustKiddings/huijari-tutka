@@ -1,7 +1,7 @@
 # Title Suomalaiset Huijaussivustot
 # Description: Lista, joka pyrkii estämään huijaussivustoja.
 # Homepage: https://github.com/JustKiddings/huijari-tutka
-# Last modified: 24/12/2026 08:01 UTC
+# Last modified: 25/12/2026 08:01 UTC
 #
 02autopalvelut.com
 0938-turvallisuus-op.info
@@ -1007,6 +1007,7 @@ avero-muse.com
 avero-newyork.us
 avero-nex.com
 avero-nixal.fr
+avero-nsk.ru
 avero-paris.com
 avero-peak.com
 avero-properties.com
@@ -1283,6 +1284,7 @@ betninjasuomi.com
 betrebelssuomi.com
 betrepublic-finland.com
 betrepublic-finland.org
+betrepublicsuomi.com
 betriot-suomi.com
 betriotcasinofinland.com
 betrixcasino-finland.com
@@ -1822,6 +1824,7 @@ casinoudenrofusmobilepay.org
 casinova-suomi.com
 casinovacasino-finland.com
 casinovacasinosuomi.com
+casinovasuomi.com
 casinoverajohn-suomi.com
 casinowyns-finland.com
 casinox-suomi.pro
@@ -1997,6 +2000,7 @@ chivero-gqvzma.rest
 chivero-gqvzmaep.rest
 chloefinland.com
 chooyj.store
+chorahelsinki.com
 christianlouboutinfinland.com
 christyopara.com
 chroniques-insoumises.com
@@ -2038,6 +2042,7 @@ clementino-helsinki.com
 cleobetra-finland.org
 cleobetra-suomi.com
 cleobetracasinofinland.com
+cleobetrasuomi.com
 clevero-industries.com
 clicfinland.fi
 clickfinland.xyz
@@ -2212,6 +2217,7 @@ cotopaxissuomi.com
 cotopaxisuomi.com
 cottagefinland.com
 cottageinfinland.com
+cottages-finland.site
 couffeinsoumise.com
 couponordeals.com
 couponordealz.com
@@ -2717,6 +2723,7 @@ dronepalvelut.com
 dropfinland.xyz
 drophelsinki.xyz
 drsoumiabenaammouch.com
+drsoumiaberrada.com
 drsoumikghosh.com
 drsoumikphysio.in
 drsoumilsinghal.com
@@ -2825,6 +2832,7 @@ eccooutlet-suomi.com
 eccooutletssuomi.com
 eccoshoesfinland.com
 eccoshopfinland.com
+echosoumission.ca
 echosoumission.com
 eco-finland.com
 ecoenergysoumission.com
@@ -2951,6 +2959,7 @@ elfbarsuomi.net
 elfbarvapesuomi.com
 elfinland.org
 elfinland.store
+elfinlandes.info
 eliashelsinki.com
 elina-butiikki-helsinki.com
 elina-helsinki.com
@@ -4748,6 +4757,7 @@ fortuminis.pro
 fortumlab.com
 fortummy.com
 fortumnet.nu
+fortumnorway.com
 fortumomentumlygest.com
 fortumon.com
 fortumopay.com
@@ -5073,6 +5083,8 @@ gnosisfinland.org
 go-finland.com
 go-soumission.com
 go-spankki-to.pro
+goalstorm-finland.com
+goalstorm-finland.net
 goalstorm-finland.org
 gocarfinland.com
 godebarrassoumission.com
@@ -7432,6 +7444,7 @@ iptvfinland4k.com
 iptvfinland4k.online
 iptvfinland8k.com
 iptvfinlande.com
+iptvfinlandfi.com
 iptvfinlandsuomi.com
 iptvisuomi.pro
 iptvpalvelu.fi
@@ -8202,6 +8215,7 @@ kingmakercasino-finland.com
 kingmakercasinos-finland.com
 kingmakercasinosuomi.com
 kingmakersuomi.com
+kingmakersuomicasino.com
 kingoffinland.com
 kingstonsuomi.com
 kinhelsinki.com
@@ -8826,6 +8840,7 @@ linnanmaanautohuolto.pro
 linnea-butiikki-helsinki.com
 linsoumis-clothing.com
 linsoumis.com
+linsoumis.org
 linsoumise.com
 linsoumise.info
 linsoumise.net
@@ -9504,6 +9519,8 @@ mavero-xo.shop
 maviestilofeminino.online
 maviestilofeminino.store
 mawuviesta.com
+max-finland.com
+max-finland.net
 maxam-suomi.com
 maxandcodresssuomi.com
 maxfinland.xyz
@@ -10311,6 +10328,7 @@ moovyx.fr
 moovyx.sbs
 moovyx.site
 moovyxx.com
+moovyxx.site
 moovyzzz.com
 mopaiguichaosusuome.cfd
 morali-helsinki.com
@@ -12261,6 +12279,7 @@ parhaat-suomi-kasinot.com
 parhaat-suomikasinot.fi
 parhaatnettikasinotsuomiin.style
 parhaatpelitsuomi.com
+parhaatsuomesta.com
 parhaatsuomihotellit.com
 parhaatsuomiopas.online
 parkanon-hinauspalvelu.fi
@@ -13872,6 +13891,7 @@ savro-helsinki.com
 savutonsuomi.com
 sayfinland.com
 sayitloudfinland.org
+sayoksoumi.com
 sbl-helsinki.org
 sbobetfinland.com
 sbx-finland.com
@@ -16008,6 +16028,7 @@ suomenteollisuushuolto.co
 suomenteollisuushuolto.info
 suomenteollisuushuolto.net
 suomenteollisuushuolto.org
+suomenterapiapaivystys.com
 suomenterasmaali.fi
 suomenterassicenter.com
 suomenterassilasitus.com
@@ -17720,6 +17741,7 @@ tendiosfinland.com
 tendioshelsinki.com
 tendiossoumissions.com
 tendiossuomi.com
+teneriffansuomikerho.com
 tennisfinland.xyz
 tenttipankki.fi
 teollisuuspalvelu918.com
@@ -20447,6 +20469,7 @@ wartaviesta.id
 wartaviesta.info
 wasborninhelsinkifinlandondecemberhesonofjournalist.cfd
 washfinland.xyz
+wasservannwodavodavodovettaeauvattenvesisuomiairaqua.online
 waterdropsuomi.com
 waterfinland.com
 wavero-lemowi.sbs
