@@ -1,7 +1,7 @@
 # Title Suomalaiset Huijaussivustot
 # Description: Lista, joka pyrkii estämään huijaussivustoja.
 # Homepage: https://github.com/JustKiddings/huijari-tutka
-# Last modified: 25/12/2026 08:01 UTC
+# Last modified: 26/12/2026 08:01 UTC
 #
 02autopalvelut.com
 0938-turvallisuus-op.info
@@ -1310,6 +1310,7 @@ betway-suomi.com
 betwest-finland.com
 betwest-finland.org
 betwest-suomi.com
+betwestfinland.com
 betwestsuomi.com
 betyopaxv.xyz
 bevisoumindustries.click
@@ -1975,6 +1976,8 @@ cherche-soumise.fr
 cherryonlinefinlandltd.com
 chessboxingfinland.com
 chetvero-protiv-banka.ru
+chetvero-v-kube-multfilm.ru
+chetvero-v-kube.ru
 chez-vero-belleville.fr
 chfinland.fi
 chi-finland.com
@@ -2959,7 +2962,9 @@ elfbarsuomi.net
 elfbarvapesuomi.com
 elfinland.org
 elfinland.store
+elfinlandes.com
 elfinlandes.info
+elfinlandes.store
 eliashelsinki.com
 elina-butiikki-helsinki.com
 elina-helsinki.com
@@ -3799,6 +3804,7 @@ finlandface.xyz
 finlandfamilystays.com
 finlandfans.xyz
 finlandfantastica.club
+finlandfarm.com
 finlandfarm.xyz
 finlandfarming.xyz
 finlandfarms.xyz
@@ -6411,6 +6417,7 @@ helsinkimulti.xyz
 helsinkimultichain.xyz
 helsinkimultisig.xyz
 helsinkimuoti.com
+helsinkimurillopettss.shop
 helsinkimushroomfestival.com
 helsinkimusical.com
 helsinkineo.xyz
@@ -6602,6 +6609,7 @@ helsinkiswingbigband.com
 helsinkisyd.com
 helsinkisymphonygrchestra.tech
 helsinkisymphonyorchestra.tech
+helsinkitallinnferry.com
 helsinkitap.com
 helsinkitap.fi
 helsinkitapwater.com
@@ -6629,10 +6637,12 @@ helsinkitop.xyz
 helsinkitophotels.com
 helsinkitopnights.com
 helsinkitour.live
+helsinkitourism.org
 helsinkitourismtickets.com
 helsinkitrader.xyz
 helsinkitrading.xyz
 helsinkitram.com
+helsinkitrams.com
 helsinkitransport.com
 helsinkitrav.com
 helsinkitribune.com
@@ -9165,6 +9175,8 @@ luxuryhelsinkiho.shop
 luxuryhelsinkistore.shop
 luxuryhelsinkistyle.shop
 luxuspalvelut.fi
+luzentavero-ai.com
+luzentavero-es.com
 luzia-helsinki.com
 luzqavero-qavolzemi-poxavqeli.shop
 luzqavero-virexolqa-kexivorla.shop
@@ -9602,6 +9614,7 @@ messoumissionplus.com
 mestaripalvelut.com
 meta-vahvista.click
 meta-vahvista515725.click
+metabosuomi.com
 metafinland.xyz
 metahelsinki.xyz
 metakanta.xyz
@@ -10623,6 +10636,7 @@ naturovero-cuisine.fr
 naturva.co
 naturva.info
 naturva.net
+naturva.shop
 naturva.store
 naturval.fr
 naturval.net
@@ -10803,6 +10817,7 @@ nifollenisoumise.com
 nigeriafinland.com
 nigeriansinfinland.com
 nightfinland.xyz
+nighthelsinki.party
 nightshiftfinland.com
 niilontienterapiapalvelut.fi
 niinanliikuntapalvelut.fi
@@ -12984,6 +12999,7 @@ pyhanlaakaripalvelut.com
 pyhanlaakaripalvelut.info
 pyhanlaakaripalvelut.net
 pyknacrinviavosuomi.xyz
+pyorahuolto.net
 pyorahuoltomm.live
 pyorahuoltopirkkala.fi
 pyorahuoltoseinajoki.fi
@@ -13400,6 +13416,7 @@ roble-invero-ai-app.com
 robocat-casino-finland.com
 robocatcasinos-finland.com
 robocatsuomi.com
+roborockssuomi.com
 roborocksuomi.com
 robotaxifinland.xyz
 robotexportfinland.com
@@ -13775,6 +13792,7 @@ samiramassoumi.space
 sammutinhuoltohelsinki.fi
 sammutinhuoltoketonen.com
 samnordean.shop
+samoningavisuomene.lt
 samsonitesuomi.com
 san-vero-milis.my.id
 sanalaskuripalvelu.com
@@ -14868,6 +14886,7 @@ soumissionenergie.com
 soumissionentrepreneurs.com
 soumissionentretien.com
 soumissionentretienmenager.com
+soumissionentretienmenager.info
 soumissionentretienplus.com
 soumissionepoxy.com
 soumissionex.com
@@ -15791,6 +15810,7 @@ suomenkattoremontit.fi
 suomenkaupungit.com
 suomenkellojakulta.com
 suomenkiekko.com
+suomenkiekkoliiga.com
 suomenkieli.com
 suomenkieliset-kasinot.com
 suomenkiinteistohuolto.fi
@@ -16629,6 +16649,7 @@ suomifx.net
 suomify.com
 suomify.fi
 suomifymedia.com
+suomiga.com
 suomigambit.com
 suomigambleportal.com
 suomigame.com
@@ -18348,6 +18369,7 @@ trafco.org
 trafco.partners
 trafco.ru
 trafco.uk
+trafcoaviation.com
 trafcodisp.ru
 trafcogroup.com
 trafcoin.com
@@ -19882,6 +19904,7 @@ vero-rides.com
 vero-ro.com
 vero-roma.com
 vero-room.online
+vero-room.ru
 vero-sa.com
 vero-salon.com
 vero-samsoe.com
@@ -20470,6 +20493,7 @@ wartaviesta.info
 wasborninhelsinkifinlandondecemberhesonofjournalist.cfd
 washfinland.xyz
 wasservannwodavodavodovettaeauvattenvesisuomiairaqua.online
+wasservannwodavodavodovettaeauvattenvesisuomiairaqua.ru
 waterdropsuomi.com
 waterfinland.com
 wavero-lemowi.sbs
