@@ -1,7 +1,7 @@
 # Title Suomalaiset Huijaussivustot
 # Description: Lista, joka pyrkii estämään huijaussivustoja.
 # Homepage: https://github.com/JustKiddings/huijari-tutka
-# Last modified: 26/12/2026 08:01 UTC
+# Last modified: 27/12/2026 08:01 UTC
 #
 02autopalvelut.com
 0938-turvallisuus-op.info
@@ -521,6 +521,7 @@ annamaijanpitopalvelu.com
 annankotipalvelu.com
 anne-mikko-helsinki.com
 annelinkotipalvelut.fi
+anonordeal.xyz
 anordealbywater.com
 anordeanetserv.xyz
 ansfinland.pro
@@ -1284,6 +1285,7 @@ betninjasuomi.com
 betrebelssuomi.com
 betrepublic-finland.com
 betrepublic-finland.org
+betrepublicfinland.com
 betrepublicsuomi.com
 betriot-suomi.com
 betriotcasinofinland.com
@@ -1397,6 +1399,7 @@ birkenstocksuomi.com
 birkenstocksuomifi.com
 bisoumi.com
 bitcoincasinosuomi.com
+bitcoincodefinland.com
 bitcoinfinland.xyz
 bitcoinhelsinki.xyz
 bitcoinordeal.com
@@ -1825,6 +1828,7 @@ casinoudenrofusmobilepay.org
 casinova-suomi.com
 casinovacasino-finland.com
 casinovacasinosuomi.com
+casinovafinland.com
 casinovasuomi.com
 casinoverajohn-suomi.com
 casinowyns-finland.com
@@ -2007,6 +2011,7 @@ chorahelsinki.com
 christianlouboutinfinland.com
 christyopara.com
 chroniques-insoumises.com
+cihmobilepay.com
 cindravero-goldenfiretrail.click
 circulareconomyfinland.eu
 cirkulsuomi.com
@@ -2045,6 +2050,7 @@ clementino-helsinki.com
 cleobetra-finland.org
 cleobetra-suomi.com
 cleobetracasinofinland.com
+cleobetrafinland.com
 cleobetrasuomi.com
 clevero-industries.com
 clicfinland.fi
@@ -2328,6 +2334,7 @@ czystyopal.pl
 d-id-vahvista.info
 d2q-sl-ab-l-e-ak-r-ep-air-oyj.lat
 dafinland.xyz
+daguoyj.com
 daikin-huolto.fi
 daikinhuolto.fi
 daily-helsinki.com
@@ -3826,6 +3833,7 @@ finlandfishing.cz
 finlandfit.xyz
 finlandfitness.com
 finlandfj.com
+finlandflags.com
 finlandflow.com
 finlandflower.com
 finlandflowers.ru
@@ -4434,6 +4442,7 @@ finlandtour.org
 finlandtour.xyz
 finlandtourist.com
 finlandtouristguide.com
+finlandtower.com
 finlandtown.xyz
 finlandtrade.cn
 finlandtrader.xyz
@@ -6193,6 +6202,7 @@ helsinkifarter.fun
 helsinkifarter.ru
 helsinkifc.com
 helsinkiferries.com
+helsinkiferriswheel.com
 helsinkifestival.org
 helsinkiff.com
 helsinkifi.com
@@ -7509,6 +7519,7 @@ iptvsuomitv.com
 iptvsuomitv.shop
 iptvsuomivip.fi
 iptvvfinland.com
+iptvvsuomi.com
 irafinlandia.com
 iranfinland.com
 ireland-finland-train-holiday-deals-777.today
@@ -8224,6 +8235,7 @@ kingmaker-suomi.com
 kingmakercasino-finland.com
 kingmakercasinos-finland.com
 kingmakercasinosuomi.com
+kingmakerfinland.com
 kingmakersuomi.com
 kingmakersuomicasino.com
 kingoffinland.com
@@ -10049,6 +10061,7 @@ mobilepaycasino.xyz
 mobilepaycasinoapp.com
 mobilepaycasinodk.com
 mobilepaycasinodk.dk
+mobilepaycasinoer.com
 mobilepaycasinofi.com
 mobilepaycasinos.com
 mobilepaycasinot.com
@@ -10073,6 +10086,7 @@ mobilepaydk.com
 mobilepaydk.link
 mobilepaydk.net
 mobilepaydk.site
+mobilepaydkcas.website
 mobilepaydkk.com
 mobilepaye.com
 mobilepaye.xyz
@@ -11381,6 +11395,7 @@ oma-edith.de
 oma-ela-kocht.cloud
 oma-ela-kocht.online
 oma-electrical.com
+oma-ella.com
 oma-ema.shop
 oma-email.site
 oma-emailing.site
@@ -13428,6 +13443,7 @@ robotitsuomi.com
 robotsfinland.com
 robustfinland.com
 robycasinosuomi.com
+rockchurchhelsinki.com
 rocket-casino-suomi.com
 rocketcasinosuomi.com
 rocketfinland.xyz
@@ -15088,6 +15104,7 @@ soumitra.dev
 soumitra.fun
 soumitra.link
 soumitra.online
+soumitra.org
 soumitrab.com
 soumitrabasu.com
 soumitrabasu.org
@@ -15897,6 +15914,7 @@ suomenmeniereliitto.fi
 suomenmeshverkot.net
 suomenmestari.ru
 suomenmetalli.com
+suomenmetsa.com
 suomenminimaailma.com
 suomenmoneta.com
 suomenmonikkoperheet.fi
@@ -16671,6 +16689,7 @@ suomigetaway.xyz
 suomiglitz.com
 suomigo.ee
 suomigo.site
+suomigohere.website
 suomigpt.com
 suomigrad.online
 suomigreenball.com
@@ -16815,6 +16834,7 @@ suomikings.com
 suomikirje.com
 suomikiuas.com
 suomikivaa.com
+suomiklubi.com
 suomikoe.fi
 suomikokokauppa.com
 suomikon.fi
@@ -17318,6 +17338,7 @@ suomitravel.org
 suomitravel.tech
 suomitravelfind.com
 suomitreffit.net
+suomitreffit.site
 suomitreffit24.fi
 suomitrend.fi
 suomitrendit.com
@@ -17492,6 +17513,7 @@ suvisuomi.com
 svaoyj.world
 svekkahelsinki.com
 svenhelsinki.com
+sverigefinland.store
 svhfinland.fi
 sviestas.com
 svm-henkilostopalvelut.com
@@ -19692,6 +19714,7 @@ vero-geothermal.energy
 vero-gestivond.com
 vero-gestivond.net
 vero-gestivonda.com
+vero-gestivonda.online
 vero-gestivonda.org
 vero-gestivonda.site
 vero-glass.com
