@@ -1,7 +1,7 @@
 # Title Suomalaiset Huijaussivustot
 # Description: Lista, joka pyrkii estämään huijaussivustoja.
 # Homepage: https://github.com/JustKiddings/huijari-tutka
-# Last modified: 27/12/2026 08:01 UTC
+# Last modified: 28/12/2026 08:01 UTC
 #
 02autopalvelut.com
 0938-turvallisuus-op.info
@@ -446,6 +446,7 @@ alvero-eyewear.com
 alvero-global.com
 alvero-health.com
 alvero-mietmoebel.de
+alvero-nis.com
 alvero-service.ch
 alvero-store.com
 alvero-systems.com
@@ -1048,6 +1049,7 @@ avoinsuomi.org
 avtpalvelut.fi
 avustajapalvelu-arjen-ilo.com
 avustajapalvelu.com
+avustajapalveluvalo.com
 avuxipalvelut.com
 avvero-oilgas.com
 awfinland.shop
@@ -1101,6 +1103,7 @@ bangboxsuomi.com
 bangkok-finlandian.info
 bangvapesuomi.com
 bankaihelsinki.com
+bankbancobanquebancabankargentariabankafaletupebrehpankki.online
 banksfinland.com
 banskyfinland.store
 baoliaoyj.mobi
@@ -3885,6 +3888,7 @@ finlandgpt.xyz
 finlandgpu.xyz
 finlandgram.xyz
 finlandguard.xyz
+finlandguidehotels.com
 finlandguild.xyz
 finlandguinea.com
 finlandhack.xyz
@@ -4203,6 +4207,7 @@ finlandpicks.xyz
 finlandpilates.com
 finlandplace.xyz
 finlandplaces.online
+finlandplanner.com
 finlandplanr.com
 finlandplant.xyz
 finlandplatform.xyz
@@ -5128,6 +5133,7 @@ goldgallerymasoumi.com
 goldstarmobilepay.xyz
 golf-in-finland.com
 golffinland.xyz
+golfinfinland.com
 golfworldfinland.net
 golfworldfinland.org
 golivero-studio.com
@@ -5208,6 +5214,7 @@ gskiinteistohuolto.fi
 gslotfinland.com
 gsoumil.com
 gtafinland.fi
+gtasuomi.com
 guessoutletfinland.com
 guessshoessuomi.com
 guesssuomi.com
@@ -5275,6 +5282,7 @@ halvero-sapphirecrest.click
 hameenatkjatilipalveluoy.com
 hameenkonttorityopalvelu.com
 hameenkyrontilijakiinteistopalveluoy.com
+hamidmasouminejad.com
 haminan-autohuolto.fi
 hammashoitopalvelurasmussen.fi
 hampartsoumian.ru
@@ -6516,6 +6524,7 @@ helsinkiprofessionals.com
 helsinkiprompt.xyz
 helsinkiproposal.com
 helsinkiproposals.com
+helsinkiproposals.fi
 helsinkiprotocol.xyz
 helsinkipublic.xyz
 helsinkipulse.click
@@ -6529,6 +6538,7 @@ helsinkiquick.xyz
 helsinkiqzvmt.com
 helsinkirain.space
 helsinkirealm.xyz
+helsinkireindeer.com
 helsinkirep.com
 helsinkiresort.co.ke
 helsinkirobot.xyz
@@ -7940,6 +7950,7 @@ karhuhelsinki.com
 karhukoplasiivouspalvelut.com
 karhusuomi.com
 karikaturvakfi.org
+karinaistenkunto.net
 karissuomenparis.net
 karisuomelaoy.fi
 karjalanvalaistuspalvelu.fi
@@ -8074,6 +8085,7 @@ kaupunkipalvelutfilk.info
 kaupunkipalvelutfiqb.info
 kaupunkipalvelutfiqh.info
 kaupunkipalvelutfisn.info
+kaurahelsinki.com
 kauttuanrakennuspalvelu.fi
 kavero-equestrian.ch
 kavero-equestrian.com
@@ -11232,6 +11244,7 @@ nwsuominet.fr
 nyrdonsuomi.com
 nyspinssuomi.com
 nyt-vahvista.store
+nytsuomessa.fi
 nzfinland.shop
 o-tunnistautuminen.com
 oakwoodhelsinki.com
@@ -11787,6 +11800,7 @@ omendonfinland.com
 omistaja-asiakaspalvelu.com
 omistaja-asiakastuki.com
 omistajanvaihdospalvelu.fi
+omniluxsuomi.com
 omoihelsinki.com
 ompelimohelsinki.com
 ompelukonehelsinki.com
@@ -13166,6 +13180,7 @@ raouffinland.com
 rapha-suomi.com
 raphaelhelsinki.com
 raphafinland.com
+raphasuomi.com
 rapid-casino-suomi.com
 rapidautohuolto.com
 rapidcasino-finland.com
@@ -15088,6 +15103,7 @@ soumith.ai
 soumith.com
 soumithandnavya.com
 soumithinturi.com
+soumithjv.me
 soumithreddypodduturi.info
 soumitiyu-xiazai.cn
 soumitiyu.com
@@ -15481,6 +15497,7 @@ stock-finland-top.tech
 stockholm-helsinki-cruise-package-se.sbs
 stockholm-helsinki-rail-vacation.today
 stockholm-helsinki.com
+stockholmhelsinkiferry.com
 stocksfinland.xyz
 stofixfinland.com
 stogasuomicsvamin.fun
@@ -17378,6 +17395,7 @@ suomiuutiset.online
 suomiuutiset.org
 suomivahvista.com
 suomivalleyviewcasino.com
+suomivalmis.com
 suomivalo.fi
 suomivape.com
 suomivarallisuus.com
@@ -18948,6 +18966,7 @@ tymosuomi.com
 tyojaterveys.info
 tyokonehuolto.com
 tyomaaturvallisuus.com
+tyonjohtajahelsinki.com
 tyonohjauspalvelu-tyotuulia.com
 tyonohjauspalvelu.com
 tyopaikalla.com
