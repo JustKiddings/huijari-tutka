@@ -1,7 +1,7 @@
 # Title Suomalaiset Huijaussivustot
 # Description: Lista, joka pyrkii estämään huijaussivustoja.
 # Homepage: https://github.com/JustKiddings/huijari-tutka
-# Last modified: 29/12/2026 08:01 UTC
+# Last modified: 30/12/2026 08:01 UTC
 #
 02autopalvelut.com
 0938-turvallisuus-op.info
@@ -998,6 +998,7 @@ avero-lab.com
 avero-living.com
 avero-london.com
 avero-loom.com
+avero-mappings.lol
 avero-marketing.com
 avero-marketing.online
 avero-marketing.store
@@ -3972,6 +3973,7 @@ finlandiavodka.com.ve
 finlandiavodka.us
 finlandiccare.com
 finlandiccoldplunge.com
+finlandicebreakercruise.com
 finlandico.xyz
 finlandicon.xyz
 finlandicplunge.com
@@ -4348,6 +4350,7 @@ finlandsign.xyz
 finlandsimulator.com
 finlandsinternationalschool.com
 finlandsite.xyz
+finlandsitrep.com
 finlandsleep.xyz
 finlandslot.xyz
 finlandslz.xyz
@@ -4660,6 +4663,7 @@ flyhelsinki.com
 flyingdresshelsinki.com
 fmafinland.com
 fmoviesta.com
+fmoviesti.site
 fmoviesti.top
 fmsuomi.com
 fohowsuomi.fi
@@ -6563,6 +6567,7 @@ helsinkis.com
 helsinkis.online
 helsinkis.top
 helsinkis.world
+helsinkis.xyz
 helsinkisalespartners.com
 helsinkisanomat.com
 helsinkisatoshi.xyz
@@ -7191,6 +7196,7 @@ icedrivingfinland.online
 icefishing-app-finland.com
 icefishing-finland.website
 icefishingtourfinland.com
+icefloatingfinland.com
 icepeak-suomi.com
 icepeakfinland.com
 icepeaksuomi.com
@@ -9434,6 +9440,7 @@ masoumise.fr
 masoumisport.com
 masoumission.com
 masoumissionpro.com
+masoumiwatch.com
 masoumiwatch.ir
 maspalvelut.com
 massage-services-in-finland.bond
@@ -9621,6 +9628,7 @@ meklaripalvelu.com
 mekonomenautohuoltokauhajoki.com
 melangeonebyvaishnodeviestates.com
 melangeonebyvaishnodeviestates.in
+meldravero-platinumcloudwing.click
 melissafortumwaterschools.com
 melodyfinland.xyz
 memberfinland.xyz
@@ -9901,6 +9909,7 @@ mobiili-talo.com
 mobiili.co.uk
 mobiili.ee
 mobiili.info
+mobiili7days.site
 mobiiliapp-online.com
 mobiiliapp.com
 mobiiliappi.fi
@@ -11213,6 +11222,7 @@ novero-lamp.store
 novibetfinland.com
 noviestates.com
 nrityopachara.com
+nrityopasana.com
 nsacpalvelut.com
 nshotelornfinland.com
 nsrfinland.coupons
@@ -12638,6 +12648,7 @@ play-suomi.net
 play4joy-finland.com
 play4joy-suomi.com
 playandstayfinland.com
+playasuomisomner.cfd
 playbazecasinofinland.com
 playbazefinland.com
 playboy-finland.com
@@ -13277,6 +13288,8 @@ regattaoutdoorssuomi.com
 regenfinland.com
 regenhelsinki.com
 registeredfinland.xyz
+regjistritregistrierungrejestrregistarregisterrekisteri.online
+regjistritregistrierungrejestrregistarregisterrekisteri.ru
 rehtimuuttopalvelut.com
 reilimorakennuspalvelut.fi
 reimahelsinkioutlet.com
@@ -19422,6 +19435,7 @@ vastaanotetutviestitsuomi.info
 vastaanottaaomfinland.info
 vastaanottamaniviestit.info
 vastaanottolaatikko-suomitunnistautuminenonline.com
+vastapalvelu.com
 vastauspalvelu.fi
 vaude-suomi.com
 vauhdikas-finland.com
@@ -19467,6 +19481,7 @@ veikkaus-pelit-kirjaudu.org
 veikkauscasinohelsinki.com
 veikkauskasinohelsinki.com
 veikkaussuomi.com
+veikkaussuomi.vip
 veikkfinlandia.store
 veikonkotipalvelut.fi
 veja-storesuomi.com
@@ -19984,6 +19999,7 @@ vero-service.ru
 vero-sh.com
 vero-shigemaru.com
 vero-shnur.com
+vero-shop.ch
 vero-shop.net
 vero-shop.org
 vero-shop.space
@@ -20159,6 +20175,7 @@ vexahelsinki.fi
 vfbfinland.run
 vfcfinland.org
 vfinlandii.life
+vfuoyj.boats
 vgdfinland.org
 vgrgaoyj.boats
 viabetsuomi.fi
@@ -20318,6 +20335,7 @@ vintageinfinland.com
 vintagetapahtumatsuomessa.com
 vintagevaatteetsuomi.com
 vintedmaksunvahvistus.click
+vintryfinlanddiactin.cyou
 vinylcasinofinland.com
 viora-helsinki.com
 vioraterveys.fi
@@ -20610,6 +20628,7 @@ wellasiakashmir.com
 wellbeingflowfinland.info
 wellensteynfinland.com
 wellnessfinland.com
+wellspin-finland.org
 welovefinland.com
 welovefinland.fi
 wemobilepay.com.br
@@ -20717,6 +20736,7 @@ wonacosuomi.com
 wonacosuomi.fi
 wonderluckfinland.com
 woodoffinland.com
+woodprimesuomi.shop
 woodworkingfinland.com
 wootingsuomi.com
 wordfinland.xyz
